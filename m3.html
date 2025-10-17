@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animated Name</title>
+    <link rel="stylesheet" href="m1.css">
+    <style>
+        /* Add this CSS for animation */
+        @keyframes fadeInOut {
+            0% {
+                opacity: 0;
+            }
+            50% {
+                opacity: 1;
+            }
+            100% {
+                opacity: 0;
+            }
+        }
+
+        .name-animation {
+            font-size: 3rem;
+            color: rgb(5, 27, 148);
+            text-align: center;
+            margin-top: 20%;
+            animation: fadeInOut 4s infinite; /* 4 seconds for one cycle */
+        }
+    </style>
+</head>
+<body>
+    <div class="name-animation">Kamaldeen Abdulateef Lawal</div>
+</body>
+</html>

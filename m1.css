@@ -1,0 +1,47 @@
+.navigation{
+    background-color: rgb(192, 218, 235);
+    width: 100%;
+    height: 100px;
+    display: flex;
+    gap:4rem;              
+    position: fixed;
+    top: 0;                 
+    left: 0;
+    right: 0;
+    justify-content: center;
+    align-items: center;      
+    font-size: large;
+    border-radius: 0 0 10px 10px; 
+    box-sizing: border-box;
+    padding: 0 1rem;
+    list-style-type: none;
+    
+}
+
+.b{
+    font-size: x-large;
+   color: white;
+    background-color: black;
+    border-radius: 4px;
+    padding: 0.4rem 0.8rem;
+    display: inline-block;
+    text-decoration: none;
+ 
+}
+
+body{
+    margin: 0;
+    padding-top: 100px;      
+    background-color: rgb(119, 171, 194);
+}
+.r{
+    color: blue;
+    font-size: xx-large;
+    font-family: Georgia, 'Times New Roman', Times, serif
+}
+.y{
+    font-size: xx-large;
+    font-style: normal;
+    color: rgb(5, 27, 148);
+    
+}

@@ -1,0 +1,78 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: url('your-background-image.jpg') no-repeat center center fixed; /* Add your background image */
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+    overflow: auto;
+}
+
+@keyframes fadeIn {
+    0% { opacity: 0; }
+    50% { opacity: 1; }
+    100% { opacity: 0; }
+}
+
+.name-container {
+    text-align: center;
+    position: relative;
+    padding: 3rem;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    animation: fadeIn 6s infinite; /* Fade in and out animation */
+}
+
+.name-animation {
+    font-size: 4.5rem;
+    font-weight: 800;
+    background: linear-gradient(45deg, #00fff2, #00ff87);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    margin: 0;
+    line-height: 1.2;
+    letter-spacing: 2px;
+}
+
+.subtitle {
+    font-size: 1.8rem;
+    background: linear-gradient(45deg, #ffffff, #a8fff9);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    margin-top: 1rem;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.role {
+    font-size: 1.2rem;
+    color: #64ffda;
+    margin-top: 0.5rem;
+    letter-spacing: 3px;
+    font-weight: 300;
+}
+
+.cta-button {
+    display: inline-block;
+    margin-top: 2rem;
+    padding: 1rem 2rem;
+    background: linear-gradient(45deg, #00fff2, #00ff87);
+    border: none;
+    border-radius: 30px;
+    color: #1a1a2e;
+    font-weight: 600;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+.cta-button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(0, 255, 242, 0.5);
+}

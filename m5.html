@@ -1,0 +1,182 @@
+<!-- ...existing code... -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Abdulateef Kamaldeen Lawal — Portfolio</title>
+  <link rel="stylesheet" href="m2.css">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- main stylesheet -->
+  <link rel="stylesheet" href="m1.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <div class="brand">AKL<span class="dot">.</span></div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a class="cta" href="#contact">Hire Me</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-inner">
+        <h2 class="eyebrow">Creative Developer & Designer</h2>
+
+        <!-- Animated name: fades in, stays, then fades out to the right (CSS only) -->
+        <h1 class="hero-name">
+          Abdulateef<br/><span>Kamaldeen Lawal</span>
+        </h1>
+
+        <p class="hero-sub">Building clean, fast and modern web experiences.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#projects">View Work</a>
+          <a class="btn ghost" href="#about">Learn More</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section about">
+      <div class="container">
+        <h3 class="section-title">About</h3>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>Hello — I'm Abdulateef Kamaldeen Lawal. I design and develop modern websites with a focus on performance, accessibility and delightful UI. I work across the full stack, from prototypes to production.</p>
+            <ul class="quick-info">
+              <li><strong>Role:</strong> Full Stack Developer</li>
+              <li><strong>Location:</strong> Your City</li>
+              <li><strong>Experience:</strong> 3+ years</li>
+            </ul>
+            <a class="btn primary" href="#contact">Let's Talk</a>
+          </div>
+          <div class="about-cards">
+            <div class="card">
+              <h4>Design</h4>
+              <p>UI/UX, prototyping, responsive design.</p>
+            </div>
+            <div class="card">
+              <h4>Development</h4>
+              <p>React, Node, REST APIs, performance-first code.</p>
+            </div>
+            <div class="card">
+              <h4>Deployment</h4>
+              <p>CI/CD, hosting, monitoring and optimisation.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section projects">
+      <div class="container">
+        <h3 class="section-title">Selected Projects</h3>
+        <div class="project-grid">
+          <article class="project">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop" alt="Project 1">
+            <div class="project-body">
+              <h4>Project One</h4>
+              <p>Responsive SaaS landing page with accessible components and performance optimisations.</p>
+              <span class="tag">React • CSS</span>
+            </div>
+          </article>
+
+          <article class="project">
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=1200&auto=format&fit=crop" alt="Project 2">
+            <div class="project-body">
+              <h4>Project Two</h4>
+              <p>Data-driven dashboard with interactive charts and secure API integration.</p>
+              <span class="tag">Node • D3</span>
+            </div>
+          </article>
+
+          <article class="project">
+            <img src="https://images.unsplash.com/photo-1518779578993-ec3579fee39f?q=80&w=1200&auto=format&fit=crop" alt="Project 3">
+            <div class="project-body">
+              <h4>Project Three</h4>
+              <p>Custom CMS and content workflow for editorial teams.</p>
+              <span class="tag">Next.js • CMS</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section skills">
+      <div class="container">
+        <h3 class="section-title">Skills</h3>
+        <div class="skills-grid">
+          <div class="skill">
+            <div class="skill-head"><strong>Frontend</strong><span>90%</span></div>
+            <div class="skill-bar"><div style="width:90%"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill-head"><strong>Backend</strong><span>80%</span></div>
+            <div class="skill-bar"><div style="width:80%"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill-head"><strong>Design</strong><span>75%</span></div>
+            <div class="skill-bar"><div style="width:75%"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <div class="container">
+        <h3 class="section-title">Contact</h3>
+        <div class="contact-grid">
+          <form class="contact-form" action="#" method="post" autocomplete="off">
+            <label>
+              <span>Name</span>
+              <input type="text" name="name" required>
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" required>
+            </label>
+            <label>
+              <span>Message</span>
+              <textarea name="message" rows="5" required></textarea>
+            </label>
+            <button class="btn primary" type="submit">Send Message</button>
+          </form>
+
+          <aside class="contact-info">
+            <h4>Get in touch</h4>
+            <p>Email: <a href="mailto:kamaldeen@example.com">kamaldeen@example.com</a></p>
+            <p>LinkedIn: <a href="#">linkedin.com/in/yourprofile</a></p>
+            <div class="socials">
+              <a href="#" aria-label="GitHub">GitHub</a>
+              <a href="#" aria-label="Twitter">Twitter</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <strong>Abdulateef Kamaldeen Lawal</strong> — Built with care.</p>
+    </div>
+  </footer>
+</body>
+</html>
+<!-- ...existing code... -->
+ 

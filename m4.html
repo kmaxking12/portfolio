@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kamaldeen Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background: linear-gradient(-45deg, #1a1a2e, #16213e, #0f3460, #1a1a2e);
+            background-size: 400% 400%;
+            animation: gradientBG 15s ease infinite;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Poppins', sans-serif;
+            overflow: hidden;
+        }
+
+        @keyframes gradientBG {
+            0% { background-position: 0% 50% }
+            50% { background-position: 100% 50% }
+            100% { background-position: 0% 50% }
+        }
+
+        @keyframes slideInOut {
+            0% { transform: translateX(-100vw); opacity: 0; }
+            20% { transform: translateX(0); opacity: 1; }
+            80% { transform: translateX(0); opacity: 1; }
+            100% { transform: translateX(100vw); opacity: 0; }
+        }
+
+        .name-container {
+            text-align: center;
+            position: relative;
+            padding: 3rem;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            animation: slideInOut 8s infinite;
+        }
+
+        .name-animation {
+            font-size: 4.5rem;
+            font-weight: 800;
+            background: linear-gradient(45deg, #00fff2, #00ff87);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            margin: 0;
+            line-height: 1.2;
+            letter-spacing: 2px;
+        }
+
+        .subtitle {
+            font-size: 1.8rem;
+            background: linear-gradient(45deg, #ffffff, #a8fff9);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            margin-top: 1rem;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        .role {
+            font-size: 1.2rem;
+            color: #64ffda;
+            margin-top: 0.5rem;
+            letter-spacing: 3px;
+            font-weight: 300;
+        }
+
+        .border-animation {
+            position: absolute;
+            inset: 0;
+            border: 2px solid transparent;
+            border-radius: 20px;
+            background: linear-gradient(45deg, #00fff2, #00ff87) border-box;
+            -webkit-mask: 
+                linear-gradient(#fff 0 0) padding-box,
+                linear-gradient(#fff 0 0);
+            mask:
+                linear-gradient(#fff 0 0) padding-box,
+                linear-gradient(#fff 0 0);
+            -webkit-mask-composite: xor;
+            mask-composite: exclude;
+            animation: borderRotate 4s linear infinite;
+        }
+
+        @keyframes borderRotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        .cta-button {
+            display: inline-block;
+            margin-top: 2rem;
+            padding: 1rem 2rem;
+            background: linear-gradient(45deg, #00fff2, #00ff87);
+            border: none;
+            border-radius: 30px;
+            color: #1a1a2e;
+            font-weight: 600;
+            text-decoration: none;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+        }
+
+        .cta-button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 20px rgba(0, 255, 242, 0.5);
+        }
+    </style>
+</head>
+<body>
+    <div class="name-container">
+        <div class="border-animation"></div>
+        <h1 class="name-animation">Abdulateef<br>Kamaldeen Lawal</h1>
+        <p class="subtitle">Creative Developer</p>
+        <p class="role">Full Stack Development | UI/UX Design</p>
+        <a href="#portfolio" class="cta-button">View Portfolio</a>
+    </div>
+</body>
+</html>
